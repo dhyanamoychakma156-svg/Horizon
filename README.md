@@ -1,6 +1,6 @@
 <div align="center">
 <h1>🌅 Horizon</h1>
-
+ 
 <p><strong>Enjoy the News itself. Leave others to Horizon</strong></p>
 
 <a href="https://trendshift.io/repositories/22864?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-22864" target="_blank" rel="noopener noreferrer">
